@@ -34,27 +34,13 @@ Corten-Matrix is built and maintained by **one person**, in their spare time. Bu
 
 ## How an issue works
 
-Most bridge bugs can only be fixed by working directly with the person who has them, so we need a private way to reach you. GitHub has no private fields, so it works like this:
-
-1. **Open an issue** with the bug report or feature request form. **Don't put your Matrix ID in it.**
-2. **A bot replies** within a few seconds, asking for your Matrix ID.
-3. **Within 1 hour, reply with a comment that contains only your Matrix ID**, for example `@you:beeper.com`. Any format is fine (`you:beeper.com`, `you@beeper.com`, a matrix.to link).
-4. **The bot deletes that comment within seconds** and passes your ID along privately. It's visible on the page for those few seconds and may show up in email notifications to people watching the repo, so reply with the ID and nothing else.
-5. **The bot confirms** it got your ID, and someone will be in touch on Matrix.
-
-### The rules, and why
-
-These apply to everyone, including the developer.
-
-| What happens | Why |
-| --- | --- |
-| **No Matrix ID within 1 hour:** the issue is closed automatically. | Without a way to reach you, the bug can't be worked on. Open a new issue when you're able to reply. |
-| **Matrix ID in the title, the form or any other comment:** the issue is closed and locked, and the ID is removed. | Anything typed into a GitHub issue is public and kept in its edit history. Only the reply comment can be deleted cleanly. |
-| **Someone else posts a Matrix ID on your issue:** their comment is removed. | Only the person who opened the issue gives a Matrix ID, and only the way described above. |
+1. **Open an issue** with the bug report or feature request form.
+2. **A bot replies** within a few seconds to confirm it's in.
+3. **If we need more from you**, like logs, we'll follow up on Discord. Join the [#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT) and mention your issue number there so we can find you. You can also put your Discord username in the form.
 
 ### What we may ask for
 
-Many bugs only happen with a particular account, chat history or setup. On Matrix we may ask for your **bridge logs** and your **bridge database**. They contain personal data such as contacts, phone numbers and message text. They're used only to find and fix your bug, never shared, and deleted when the issue is closed. Sending them is your choice, but some bugs can't be fixed without them.
+Many bugs only happen with a particular account, chat history or setup. On Discord we may ask for your **bridge logs** and your **bridge database**. They contain personal data such as contacts, phone numbers and message text. They're used only to find and fix your bug, never shared, and deleted when the issue is closed. Sending them is your choice, but some bugs can't be fixed without them. Never post them in an issue: this page is public.
 
 When you paste log lines into an issue, remove phone numbers, email addresses and message text first.
 
