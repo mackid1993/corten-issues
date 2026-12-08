@@ -14,16 +14,24 @@ body:
 
         Corten-Matrix is built and maintained by one person, in their spare time. Serious bugs come first, then minor bugs, then feature requests. Feature requests are read, and good ones get built eventually, but never ahead of a bug. Some won't happen at all.
 
-        ### If we need more from you
+        ### How to give us your Matrix ID (required, and kept private only this way)
 
-        We follow up on Discord. Join the **[#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT)** and mention your issue number there, or add your Discord username below. Don't post logs or anything private on GitHub: this page is public.
+        We fix bugs by working with you directly on Matrix, not Discord. Bug follow-up can mean sharing logs and your bridge database, and Matrix direct messages are end-to-end encrypted, so only you and the developer can read them. That's for your security. **Don't put your Matrix ID in this form.** Instead:
+
+        1. Submit this issue.
+        2. **Within 1 hour**, reply to it with a comment that contains **only** your Matrix ID, like `@you:beeper.com`.
+        3. A bot deletes that comment within seconds and sends your ID privately to the maintainers.
+
+        - **No reply within 1 hour:** the issue is closed automatically.
+        - **Matrix ID put anywhere else** (title, this form, any other comment): it's public, and the issue is closed and locked. If that happens, it's because the steps above weren't followed.
+        - Your reply is visible on GitHub for a few seconds before the bot removes it, and may be included in email notifications to people watching this repository.
 
   - type: input
-    id: discord_username
+    id: room_display_name
     attributes:
-      label: Your Discord username
-      description: Optional. So we can message you on Discord if we need more, like logs. It's visible on this public page.
-      placeholder: "e.g. jane_bridges"
+      label: If you're already in our Matrix room, what's your display name?
+      description: Optional. The name people see you as in the room, so we know who you are. Not your Matrix ID.
+      placeholder: "e.g. Jane, or jane-bridges"
     validations:
       required: false
 
@@ -50,4 +58,6 @@ body:
         - label: This is a feature request, not a setup question. Setup questions go in the #corten-matrix channel on the OpenBubbles Discord.
           required: true
         - label: I understand feature requests come after bugs and may wait a long while, or not happen at all.
+          required: true
+        - label: I will reply with only my Matrix ID as a comment within 1 hour, and I won't put it anywhere else.
           required: true

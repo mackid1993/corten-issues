@@ -28,23 +28,31 @@ body:
 
         ### What we may ask for
 
-        Many bridge bugs only happen with a specific account, chat history or device setup. If we can't reproduce your problem on our own machines, we can't fix it. So we may message you on Discord and ask for:
+        Many bridge bugs only happen with a specific account, chat history or device setup. If we can't reproduce your problem on our own machines, we can't fix it. So we will usually message you on Matrix and may ask for:
 
         - your full bridge logs
         - your bridge database
 
         These contain personal data, such as contacts, phone numbers and message content. We use them only to find and fix your bug, we don't share them, and we delete them when we're done. Sending them is your choice, but without them we often can't help.
 
-        ### If we need more from you
+        ### How to give us your Matrix ID (required, and kept private only this way)
 
-        We follow up on Discord. Join the **[#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT)** and mention your issue number there, or add your Discord username below. Don't post logs or anything private on GitHub: this page is public.
+        We fix bugs by working with you directly on Matrix, not Discord. Bug follow-up can mean sharing logs and your bridge database, and Matrix direct messages are end-to-end encrypted, so only you and the developer can read them. That's for your security. **Don't put your Matrix ID in this form.** Instead:
+
+        1. Submit this issue.
+        2. **Within 1 hour**, reply to it with a comment that contains **only** your Matrix ID, like `@you:beeper.com`.
+        3. A bot deletes that comment within seconds and sends your ID privately to the maintainers.
+
+        - **No reply within 1 hour:** the issue is closed automatically.
+        - **Matrix ID put anywhere else** (title, this form, any other comment): it's public, and the issue is closed and locked. If that happens, it's because the steps above weren't followed.
+        - Your reply is visible on GitHub for a few seconds before the bot removes it, and may be included in email notifications to people watching this repository.
 
   - type: input
-    id: discord_username
+    id: room_display_name
     attributes:
-      label: Your Discord username
-      description: Optional. So we can message you on Discord if we need more, like logs. It's visible on this public page.
-      placeholder: "e.g. jane_bridges"
+      label: If you're already in our Matrix room, what's your display name?
+      description: Optional. The name people see you as in the room, so we know who you are. Not your Matrix ID.
+      placeholder: "e.g. Jane, or jane-bridges"
     validations:
       required: false
 
@@ -122,7 +130,7 @@ body:
     id: logs
     attributes:
       label: Relevant log lines
-      description: Run `corten-matrix logs` and paste just the lines around the problem. Remove phone numbers, emails and message text. We'll ask for full logs on Discord if we need them.
+      description: Run `corten-matrix logs` and paste just the lines around the problem. Remove phone numbers, emails and message text. We'll ask for full logs on Matrix if we need them.
       render: text
     validations:
       required: false
@@ -136,5 +144,7 @@ body:
           required: true
         - label: This happens on the latest release.
           required: true
-        - label: I understand you may contact me on Discord and ask for my logs and bridge database, and that some bugs can't be fixed without them.
+        - label: I understand you may contact me on Matrix and ask for my logs and bridge database, and that some bugs can't be fixed without them.
+          required: true
+        - label: I will reply with only my Matrix ID as a comment within 1 hour, and I won't put it anywhere else.
           required: true
