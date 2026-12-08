@@ -334,6 +334,8 @@ jobs:
 
           SENT = [0]
           def notify(kind, issue, actor, note=None, comment=None):
+              # Room notices are off: the community moved to Discord, where no bot posts.
+              return
               if quiet(issue):
                   return
               num, title, url = issue["number"], issue["title"], issue["html_url"]

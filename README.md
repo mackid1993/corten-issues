@@ -13,7 +13,7 @@ This repo is where you report bugs in Corten-Matrix. There's no code here, just 
 > [!CAUTION]
 > ## Issues are for bridge bugs, not setup help
 >
-> Setup questions and "how do I...?" go in the **[community room](https://matrix.to/#/#corten-matrix:beeper.com)**, where people who run the bridge help each other. Setup instructions are on **[corten-matrix.com](https://corten-matrix.com)**.
+> Setup questions and "how do I...?" go in the **[#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT)**, where people who run the bridge help each other. Setup instructions are on **[corten-matrix.com](https://corten-matrix.com)**.
 >
 > **Issues asking for setup help are closed.**
 
@@ -30,7 +30,7 @@ Corten-Matrix is built and maintained by **one person**, in their spare time. Bu
 - **Update first.** Run `corten-matrix update` and check the problem still happens on the latest release.
 - **Search the existing issues.** Someone may have hit it already, open or closed.
 - **Is it really the bridge?** If the same thing fails in Apple's own Messages app, it's an Apple account problem, not a bridge bug.
-- **Setup questions** belong in the [community room](https://matrix.to/#/#corten-matrix:beeper.com). Everything about setting it up is on [corten-matrix.com](https://corten-matrix.com).
+- **Setup questions** belong in the [#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT). Everything about setting it up is on [corten-matrix.com](https://corten-matrix.com).
 
 ## How an issue works
 
@@ -68,7 +68,7 @@ An issue may be closed if it can't be reproduced, if we can't reach you, or if t
 
 ## Please don't
 
-- Use issues for setup help or general questions. Ask in the [community room](https://matrix.to/#/#corten-matrix:beeper.com).
+- Use issues for setup help or general questions. Ask in the [#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT).
 - Open a new issue for setup help after one was closed as not a bridge bug.
 - Post logs, databases or anything private in an issue.
 - Open duplicate issues to get attention.

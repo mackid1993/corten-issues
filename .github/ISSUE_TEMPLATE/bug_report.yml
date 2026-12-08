@@ -8,7 +8,7 @@ body:
         > [!CAUTION]
         > ## Issues are for bridge bugs, not setup help
         >
-        > Setup questions and "how do I...?" go in the **[community room](https://matrix.to/#/#corten-matrix:beeper.com)**, where people who run the bridge help each other. Setup instructions are on **[corten-matrix.com](https://corten-matrix.com)**.
+        > Setup questions and "how do I...?" go in the **[#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT)**, where people who run the bridge help each other. Setup instructions are on **[corten-matrix.com](https://corten-matrix.com)**.
         >
         > **Issues asking for setup help are closed.**
 
@@ -140,7 +140,7 @@ body:
     attributes:
       label: Before you submit
       options:
-        - label: This is a bug in the bridge, not a setup question. Setup questions go in the community room.
+        - label: This is a bug in the bridge, not a setup question. Setup questions go in the #corten-matrix channel on the OpenBubbles Discord.
           required: true
         - label: This happens on the latest release.
           required: true

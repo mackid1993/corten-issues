@@ -8,7 +8,7 @@ body:
         > [!CAUTION]
         > ## Issues are not for setup help
         >
-        > Setup questions and "how do I...?" go in the **[community room](https://matrix.to/#/#corten-matrix:beeper.com)**, where people who run the bridge help each other. Setup instructions are on **[corten-matrix.com](https://corten-matrix.com)**.
+        > Setup questions and "how do I...?" go in the **[#corten-matrix channel on the OpenBubbles Discord](https://discord.gg/BYfa3nMUT)**, where people who run the bridge help each other. Setup instructions are on **[corten-matrix.com](https://corten-matrix.com)**.
 
         ### One developer. Bugs come first.
 
@@ -55,7 +55,7 @@ body:
     attributes:
       label: Before you submit
       options:
-        - label: This is a feature request, not a setup question. Setup questions go in the community room.
+        - label: This is a feature request, not a setup question. Setup questions go in the #corten-matrix channel on the OpenBubbles Discord.
           required: true
         - label: I understand feature requests come after bugs and may wait a long while, or not happen at all.
           required: true
